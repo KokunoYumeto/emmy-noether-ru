@@ -7,19 +7,17 @@
 
 [**Читать основной текст — PDF, 523 страницы**](https://github.com/KokunoYumeto/emmy-noether-ru/releases/download/noether-ru-2026-11-15-r2/01-noether-ru-base.pdf) ·
 [Текст с редакционными исправлениями — PDF, 528 страниц](https://github.com/KokunoYumeto/emmy-noether-ru/releases/download/noether-ru-2026-11-15-r2/04-noether-ru-emendations.pdf) ·
-[Все файлы издания от 27 октября 2026 года](https://github.com/KokunoYumeto/emmy-noether-ru/releases/tag/noether-ru-2026-11-15-r2)
+[Все файлы издания](https://github.com/KokunoYumeto/emmy-noether-ru/releases/tag/noether-ru-2026-11-15-r2)
+
+[Рабочие тексты в LaTeX (ZIP)](working-texts/noether-ru.zip) · [Различия между изданиями](https://github.com/KokunoYumeto/emmy-noether#known-differences-between-editions)
+
+В опубликованных PDF статьи 41–43 даны с сокращениями. В архиве есть развёрнутые переводы этих статей и два варианта текста с разночтениями в формулах и примечаниях. В статье 20 знак Γ местами не отображается.
 
 ## How this was made: AI's failure modes, and what we do about them
 
-Everything here was produced by AI. The translation was made in a first pass mostly by GPT-5.6 Sol (OpenAI Codex,
-reasoning effort ultra) (July and August 2026). Its formulas were then brought into line with the German text, which Claude Opus 5.5 at
-effort max compared page by page with Noether's printed originals (785 page checks, 26 October 2026), in automatic and
-hand rounds by Claude Opus 5.5 at effort max (26-27 October; 2,570 lines in the last hand round), against the known
-failures of AI translation of mathematics: renamed letters, formulas changed or dropped, statements narrowed, passages
-reworked or garbled, sentences and displays dropped, broken layout. Every change passes a release filter, and every PDF
-is checked for lines running into the margin (Claude Opus 5.5 at effort high, 15 November). No person has reviewed the
-translation. What was done in each round, the measured figures and what is still open:
-[How this was made](https://github.com/KokunoYumeto/emmy-noether#how-this-was-made-ais-failure-modes-and-what-we-do-about-them).
+The original works are by Emmy Noether and the authors named in each text. Kurt Hentzelt is the author of Paper 22, edited by Noether. B. L. van der Waerden wrote up her lectures for Paper 34. Max Deuring recorded the lectures of 1929/30. Each contribution has its own rights history.
+
+The translation and typesetting are AI-produced. The German printing is the reference for notation, formulas and footnotes. The translation has no comprehensive human review. See the [editorial account](https://github.com/KokunoYumeto/emmy-noether#how-this-was-made-ais-failure-modes-and-what-we-do-about-them) and the [paper-by-paper qualifications](https://github.com/KokunoYumeto/emmy-noether#known-differences-between-editions).
 
 ## Как создано издание
 
@@ -72,4 +70,4 @@ translation. What was done in each round, the measured figures and what is still
 
 ## Права
 
-Эмми Нётер умерла в 1935 году, поэтому её труды находятся в общественном достоянии в Европейском союзе и везде, где срок охраны истекает через 70 лет после смерти автора. В США её работы, впервые опубликованные в 1931 году или позднее, охраняются до истечения 95 лет после публикации (работы 1931 года становятся свободными 1 января 2027 года). В той мере, в какой издатель обладает правами на перевод, исправления и набор, выполненные ИИ, он передаёт их в общественное достояние по [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/deed.ru). Лекции в записи M. Deuring, работа H. Kapferer и вклад названных соавторов этим заявлением не охватываются; права на них остаются за их авторами или наследниками.
+Собственные труды Нётер, изданные при её жизни, перешли в общественное достояние по общему правилу ЕС. В США это относится к публикациям до 1931 года. Для более поздних публикаций срок охраны может составлять 95 лет и определяется отдельно. В той мере, в какой издатель обладает правами на перевод, исправления и набор, выполненные ИИ, он передаёт их в общественное достояние по [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/deed.ru). Лекции в записи M. Deuring, работа H. Kapferer и вклад названных соавторов этим заявлением не охватываются; права на них остаются за их авторами или наследниками.
