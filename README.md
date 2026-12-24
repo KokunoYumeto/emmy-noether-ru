@@ -5,6 +5,8 @@
 (H. Kapferer) с дополнением, написанным совместно с Э. Нётер, а также библиография и списки кратких сообщений,
 рецензий и книг, в подготовке которых участвовала Эмми Нётер. Издание выходит в PDF и в редактируемом LaTeX.
 
+**Тридцать три статьи в более новом тексте (22 декабря 2026 года).** Статьи 1–16, 18–31, 33, 35 и 36 полностью сверены с немецким текстом и исправлены (Claude Opus 5.6, effort extra high): [читать по-русски](https://openmaths.org/editions/emmy-noether/2026-12-22/noether-selected-papers-1907-1930.pdf#page=1266) в [издании на немецком языке и в десяти переводах](https://openmaths.org/editions/emmy-noether/2026-12-22/), со словарём терминов и пояснением обозначений на русском языке ([LaTeX и другие файлы](https://github.com/KokunoYumeto/emmy-noether/releases/tag/noether-selected-2026-12-22)). Остальные статьи, лекции и библиография — в полном издании:
+
 [**Читать основной текст — PDF, 523 страницы**](https://github.com/KokunoYumeto/emmy-noether-ru/releases/download/noether-ru-2026-11-15-r2/01-noether-ru-base.pdf) ·
 [Текст с редакционными исправлениями — PDF, 528 страниц](https://github.com/KokunoYumeto/emmy-noether-ru/releases/download/noether-ru-2026-11-15-r2/04-noether-ru-emendations.pdf) ·
 [Все файлы издания](https://github.com/KokunoYumeto/emmy-noether-ru/releases/tag/noether-ru-2026-11-15-r2)
